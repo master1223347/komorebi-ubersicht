@@ -5,7 +5,7 @@ export const refreshFrequency = 60000;
 export const command = 'date +%s';
 export const className = `top: 0; left: 0; width: 100vw; height: 100vh; pointer-events: none;`;
 
-const groups = [['Example rituals', ['Add a ritual']]];
+const groups = [];
 
 function Garden() {
   return <svg className="garden" viewBox="0 0 96 64" aria-hidden="true" shapeRendering="crispEdges">

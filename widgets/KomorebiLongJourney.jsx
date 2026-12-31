@@ -4,7 +4,7 @@ import { beginDrag, restorePosition, widgetDraggingEnabled } from '/Users/abhi/L
 export const className = `top:0; left:0; width:100vw; height:100vh; pointer-events:none;`;
 export const command = '';
 export const refreshFrequency = false;
-const seed = [{ id:'example-goal', title:'Add a goal', category:'academic', notes:'' }];
+const seed = [];
 const categories = [
   { id: 'academic', name: 'Academic & Technical Mastery', icon: '◇' },
   { id: 'career', name: 'Career & Business', icon: '▤' },
