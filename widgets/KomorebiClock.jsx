@@ -1,4 +1,4 @@
-import { beginDrag, restorePosition, widgetDraggingEnabled } from '/Users/abhi/Library/Application Support/Komorebi/foundation/shared/layout.cjs';
+import { beginDrag, restorePosition, widgetDraggingEnabled } from '../foundation/shared/layout.cjs';
 import { run } from 'uebersicht';
 
 export const className = `top:0; left:0; width:100vw; height:100vh; pointer-events:none;`;

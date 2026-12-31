@@ -1,5 +1,5 @@
-import { beginDrag, restorePosition, widgetDraggingEnabled } from '/Users/abhi/Library/Application Support/Komorebi/foundation/shared/layout.cjs';
-import { dateKey, addDays, occurrences, validDate } from '/Users/abhi/Library/Application Support/Komorebi/foundation/shared/calendar.cjs';
+import { beginDrag, restorePosition, widgetDraggingEnabled } from '../foundation/shared/layout.cjs';
+import { dateKey, addDays, occurrences, validDate } from '../foundation/shared/calendar.cjs';
 
 export const className = `top:0; left:0; width:100vw; height:100vh; pointer-events:none;`;
 export const command = '';

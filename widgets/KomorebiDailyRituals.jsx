@@ -1,5 +1,5 @@
 // Desktop placement follows the perimeter widget map.
-import { beginDrag, restorePosition, widgetDraggingEnabled } from '/Users/abhi/Library/Application Support/Komorebi/foundation/shared/layout.cjs';
+import { beginDrag, restorePosition, widgetDraggingEnabled } from '../foundation/shared/layout.cjs';
 
 export const refreshFrequency = 60000;
 export const command = 'date +%s';

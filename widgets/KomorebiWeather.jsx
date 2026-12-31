@@ -1,4 +1,4 @@
-import { beginDrag, restorePosition, widgetDraggingEnabled } from '/Users/abhi/Library/Application Support/Komorebi/foundation/shared/layout.cjs';
+import { beginDrag, restorePosition, widgetDraggingEnabled } from '../foundation/shared/layout.cjs';
 import { run } from 'uebersicht';
 
 export const className = `top:0; left:0; width:100vw; height:100vh; pointer-events:none;`;
@@ -44,7 +44,7 @@ async function bridge(request) {
   const bytes=new TextEncoder().encode(JSON.stringify(request));
   let binary=''; for(const byte of bytes) binary+=String.fromCharCode(byte);
   const payload=btoa(binary);
-  const result=await run('printf %s '+quote(payload)+' | '+quote('/Users/abhi/.nvm/versions/node/v24.16.0/bin/node')+' '+quote('/Users/abhi/Library/Application Support/Komorebi/foundation/shared/bridge.cjs'));
+  const result=await run('printf %s '+quote(payload)+' | '+'node '+ '"$HOME/Library/Application Support/Übersicht/foundation/shared/bridge.cjs"');
   const parsed=JSON.parse(result);
   if(!parsed.ok) throw Error(parsed.error);
   return parsed;

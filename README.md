@@ -4,6 +4,8 @@ A collection of Japanese-inspired desktop widgets and animated village decoratio
 
 The `widgets` directory contains the live widget sources. The `foundation` directory contains the shared services and layout code.
 
-The current source reflects a personal installation. Several widgets use absolute paths under `/Users/abhi/Library/Application Support/Komorebi/foundation` and a specific Node installation. Those paths need adjustment for another account or machine. Widget state is stored locally and is not included in this repository.
+Install Übersicht and Node.js, then copy the contents of `widgets` into `~/Library/Application Support/Übersicht/widgets` and copy `foundation` into `~/Library/Application Support/Übersicht/foundation`. Widget imports resolve the shared code relative to the widgets folder. The service-backed widgets invoke `node` through Übersicht's environment, so Node must be available on its PATH.
+
+Widget state is stored locally and is not included in this repository.
 
 Run the shared foundation tests with `cd foundation && npm test`.
